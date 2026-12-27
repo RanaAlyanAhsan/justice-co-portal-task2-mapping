@@ -1,0 +1,35 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: admin
+Potential weak point: -
+Observed: Admin can view generated case detail
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+GET /case/1 HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+Cookie: justice_sid=<REDACTED>
+
+
+RESPONSE (received, with redactions)
+HTTP/1.1 200 OK
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1381
+X-Content-Type-Options: nosniff
+Cache-Control: no-store
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case details | Justice & Co. [SIMULATION]</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="top"><a class="brand" href="/">JUSTICE<span>&</span>CO. <small>SIMULATED PORTAL</small></a>
+<nav><a href="/">Home</a><a href="/intake">Client intake</a><a href="/case-status">Case status</a><a href="/admin">Admin</a><form class="navform" method="post" action="/logout"><button class="small">Log out</button></form></nav></div></header>
+<div class="warning">LOCAL TRAINING LAB • GENERATED SAMPLE RECORDS ONLY • NOT A REAL LAW FIRM SERVICE</div>
+<main><div class="eyebrow">CASE DETAIL / SYNTHETIC RECORD</div><h1>Sample contract review</h1>
+            <div class="panel"><p><strong>Reference:</strong> DEMO-2026-001</p><p><strong>Client:</strong> Sample Client 001</p>
+            <p><strong>Category:</strong> Contract</p><p><strong>Status:</strong> <span class="tag">Open</span></p>
+            <p><strong>Generated description:</strong></p><div class="case-note">Generated scenario: reviewing a fictional service agreement.</div></div></main><footer><span>Justice & Co. Law Associates · simulated client intake security lab</span><span class="who">Sample Administrator · admin</span></footer>
+</body></html>

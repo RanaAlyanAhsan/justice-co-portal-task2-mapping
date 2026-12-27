@@ -1,0 +1,39 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: admin
+Potential weak point: -
+Observed: Admin can view authenticated homepage
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+GET / HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+Cookie: justice_sid=<REDACTED>
+
+
+RESPONSE (received, with redactions)
+HTTP/1.1 200 OK
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1992
+X-Content-Type-Options: nosniff
+Cache-Control: no-store
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Justice & Co. [SIMULATION]</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="top"><a class="brand" href="/">JUSTICE<span>&</span>CO. <small>SIMULATED PORTAL</small></a>
+<nav><a href="/">Home</a><a href="/intake">Client intake</a><a href="/case-status">Case status</a><a href="/admin">Admin</a><form class="navform" method="post" action="/logout"><button class="small">Log out</button></form></nav></div></header>
+<div class="warning">LOCAL TRAINING LAB • GENERATED SAMPLE RECORDS ONLY • NOT A REAL LAW FIRM SERVICE</div>
+<main><div class="eyebrow">CLIENT SERVICES / TRAINING ENVIRONMENT</div>
+            <section class="hero"><div><h1>Clear information.<br>Confident next steps.</h1>
+            <p>A simulated legal intake and case tracking portal, created for an authorized local penetration-testing exercise.</p>
+            <div class="actions"><a class="button" href="/intake">Start sample intake</a><a class="button secondary" href="/case-status">View sample case status</a></div></div>
+            <aside class="hero-card"><div class="big">09</div><strong>Generated case examples</strong><p>No actual legal matters, clients or sensitive records are held here.</p></aside></section>
+            <div class="cards"><article><span class="number">01</span><h3>Client intake</h3><p>Submit a mock matter using only invented details.</p></article>
+            <article><span class="number">02</span><h3>Case tracker</h3><p>Check the status of generated demonstration cases.</p></article>
+            <article><span class="number">03</span><h3>Staff console</h3><p>Admin-only review of simulated case submissions.</p></article></div></main><footer><span>Justice & Co. Law Associates · simulated client intake security lab</span><span class="who">Sample Administrator · admin</span></footer>
+</body></html>

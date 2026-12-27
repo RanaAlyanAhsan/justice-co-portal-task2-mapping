@@ -1,0 +1,26 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: admin
+Potential weak point: WP-06
+Observed: Admin cookie flags observed directly
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+POST /login HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 45
+
+username=sample_admin&password=[REDACTED]
+
+RESPONSE (received, with redactions)
+HTTP/1.1 303 See Other
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Location: /
+Set-Cookie: justice_sid=<REDACTED>; HttpOnly; SameSite=Lax; Path=/
+Content-Length: 0
+
+

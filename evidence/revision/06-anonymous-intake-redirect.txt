@@ -1,0 +1,22 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: public
+Potential weak point: -
+Observed: Unauthenticated intake redirects to login
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+GET /intake HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+
+
+RESPONSE (received, with redactions)
+HTTP/1.1 303 See Other
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Location: /login
+Content-Length: 0
+
+

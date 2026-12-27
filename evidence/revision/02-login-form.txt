@@ -1,0 +1,35 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: public
+Potential weak point: WP-04
+Observed: Login form contains username/password but no csrf token field
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+GET /login HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+
+
+RESPONSE (received, with redactions)
+HTTP/1.1 200 OK
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1251
+X-Content-Type-Options: nosniff
+Cache-Control: no-store
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login | Justice & Co. [SIMULATION]</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="top"><a class="brand" href="/">JUSTICE<span>&</span>CO. <small>SIMULATED PORTAL</small></a>
+<nav><a href="/">Home</a><a href="/intake">Client intake</a><a href="/case-status">Case status</a><a href="/login">Login</a></nav></div></header>
+<div class="warning">LOCAL TRAINING LAB • GENERATED SAMPLE RECORDS ONLY • NOT A REAL LAW FIRM SERVICE</div>
+<main><section class="panel narrow"><div class="eyebrow">SECURE ACCESS / LAB DEMO</div>
+                <h1>Sign in</h1><p>Use the synthetic demo accounts documented in README.md.</p>
+                <form method="post" action="/login"><label>Username<input name="username" required autocomplete="username"></label>
+                <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+                <button class="button" type="submit">Sign in</button></form></section></main><footer><span>Justice & Co. Law Associates · simulated client intake security lab</span></footer>
+</body></html>

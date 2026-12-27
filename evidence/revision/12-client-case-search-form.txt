@@ -1,0 +1,35 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: client
+Potential weak point: -
+Observed: 
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+GET /case-status HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+Cookie: justice_sid=<REDACTED>
+
+
+RESPONSE (received, with redactions)
+HTTP/1.1 200 OK
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1229
+X-Content-Type-Options: nosniff
+Cache-Control: no-store
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case status | Justice & Co. [SIMULATION]</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="top"><a class="brand" href="/">JUSTICE<span>&</span>CO. <small>SIMULATED PORTAL</small></a>
+<nav><a href="/">Home</a><a href="/intake">Client intake</a><a href="/case-status">Case status</a><form class="navform" method="post" action="/logout"><button class="small">Log out</button></form></nav></div></header>
+<div class="warning">LOCAL TRAINING LAB • GENERATED SAMPLE RECORDS ONLY • NOT A REAL LAW FIRM SERVICE</div>
+<main><div class="eyebrow">CASE TRACKING</div><h1>Case status</h1>
+            <p>Use a generated reference such as <code>DEMO-2026-001</code>.</p>
+            <div class="panel"><form method="get" action="/case-status"><label>Reference number
+            <input name="ref" value="" placeholder="DEMO-2026-001"></label><button class="button">Search</button></form></div></main><footer><span>Justice & Co. Law Associates · simulated client intake security lab</span><span class="who">Sample Client 001 · client</span></footer>
+</body></html>

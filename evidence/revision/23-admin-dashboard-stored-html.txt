@@ -1,0 +1,55 @@
+Justice & Co. — LOCAL HTTP capture, generated sample data only
+Role: admin
+Potential weak point: WP-03
+Observed: Admin table response contains literal <b>LAB-MARKER-ONLY</b> in generated description, not HTML escaped
+URL target: http://127.0.0.1:5057
+Password and justice_sid token values: permanently redacted below.
+
+REQUEST (sent, with redactions)
+GET /admin HTTP/1.1
+Host: 127.0.0.1:5057
+User-Agent: JusticeTask2-Evidence/1.0
+Accept: text/html,application/json,text/css
+Cookie: justice_sid=<REDACTED>
+
+
+RESPONSE (received, with redactions)
+HTTP/1.1 200 OK
+Server: JusticeLab/1.0 Python/3.13.5
+Date: Sun, 27 Dec 2026 08:46:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 3620
+X-Content-Type-Options: nosniff
+Cache-Control: no-store
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | Justice & Co. [SIMULATION]</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="top"><a class="brand" href="/">JUSTICE<span>&</span>CO. <small>SIMULATED PORTAL</small></a>
+<nav><a href="/">Home</a><a href="/intake">Client intake</a><a href="/case-status">Case status</a><a href="/admin">Admin</a><form class="navform" method="post" action="/logout"><button class="small">Log out</button></form></nav></div></header>
+<div class="warning">LOCAL TRAINING LAB • GENERATED SAMPLE RECORDS ONLY • NOT A REAL LAW FIRM SERVICE</div>
+<main><div class="eyebrow">STAFF DASHBOARD / SAMPLE DATA</div><h1>Admin area</h1>
+            <p>All records are synthetic. This console is accessible only to the demo administrator account.</p>
+            <div class="panel"><div class="statline"><strong>10</strong> Generated case records</div>
+            <div class="table-scroll"><table><tr><th>Reference</th><th>Sample client</th><th>Matter</th><th>Status</th><th>Description</th></tr><tr><td>DEMO-NEW-0010</td><td>Sample Client 001</td>
+                <td>Lab validation only</td><td>Open</td>
+                <td><div class="admin-note"><b>LAB-MARKER-ONLY</b></div></td></tr><tr><td>DEMO-2026-009</td><td>Sample Client 003</td>
+                <td>Sample intake follow-up</td><td>In Review</td>
+                <td><div class="admin-note">Generated scenario: testing sample workflow only.</div></td></tr><tr><td>DEMO-2026-008</td><td>Sample Client 003</td>
+                <td>Sample records request</td><td>Waiting for Client</td>
+                <td><div class="admin-note">Generated scenario: mock records collection.</div></td></tr><tr><td>DEMO-2026-007</td><td>Sample Client 003</td>
+                <td>Sample commercial query</td><td>Open</td>
+                <td><div class="admin-note">Generated scenario: a simulated business filing.</div></td></tr><tr><td>DEMO-2026-006</td><td>Sample Client 002</td>
+                <td>Sample case update</td><td>In Review</td>
+                <td><div class="admin-note">Generated scenario: request for fictional status information.</div></td></tr><tr><td>DEMO-2026-005</td><td>Sample Client 002</td>
+                <td>Sample documentation</td><td>Closed</td>
+                <td><div class="admin-note">Generated scenario: not associated with a real individual.</div></td></tr><tr><td>DEMO-2026-004</td><td>Sample Client 002</td>
+                <td>Sample tenancy issue</td><td>Open</td>
+                <td><div class="admin-note">Generated scenario: entirely invented tenancy matter.</div></td></tr><tr><td>DEMO-2026-003</td><td>Sample Client 001</td>
+                <td>Sample consultation</td><td>Waiting for Client</td>
+                <td><div class="admin-note">Generated scenario: general non-real consultation.</div></td></tr><tr><td>DEMO-2026-002</td><td>Sample Client 001</td>
+                <td>Sample billing question</td><td>In Review</td>
+                <td><div class="admin-note">Generated scenario: request for a mock billing explanation.</div></td></tr><tr><td>DEMO-2026-001</td><td>Sample Client 001</td>
+                <td>Sample contract review</td><td>Open</td>
+                <td><div class="admin-note">Generated scenario: reviewing a fictional service agreement.</div></td></tr></table></div></div></main><footer><span>Justice & Co. Law Associates · simulated client intake security lab</span><span class="who">Sample Administrator · admin</span></footer>
+</body></html>
